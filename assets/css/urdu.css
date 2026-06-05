@@ -1,0 +1,166 @@
+/**
+ * Urdu Language Styles - RTL Support
+ */
+
+.lang-ur {
+    font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', 'Inter', sans-serif;
+    line-height: 2.2;
+}
+
+.lang-ur h1, 
+.lang-ur h2, 
+.lang-ur h3, 
+.lang-ur h4, 
+.lang-ur h5, 
+.lang-ur h6 {
+    font-family: 'Noto Nastaliq Urdu', 'Playfair Display', serif;
+    line-height: 2;
+    word-spacing: 2px;
+}
+
+.lang-ur p {
+    line-height: 2.2;
+    text-align: right;
+}
+
+.lang-ur .hero-title {
+    font-family: 'Noto Nastaliq Urdu', 'Playfair Display', serif;
+    line-height: 1.8;
+}
+
+.lang-ur .nav-link {
+    font-family: 'Noto Nastaliq Urdu', 'Inter', sans-serif;
+}
+
+.lang-ur .btn {
+    font-family: 'Noto Nastaliq Urdu', 'Inter', sans-serif;
+}
+
+.lang-ur .form-control,
+.lang-ur .form-select,
+.lang-ur .form-label {
+    font-family: 'Noto Nastaliq Urdu', 'Inter', sans-serif;
+    text-align: right;
+}
+
+.lang-ur .section-title p {
+    text-align: center;
+}
+
+.lang-ur .footer-links a {
+    text-align: right;
+}
+
+.lang-ur .footer-contact li {
+    text-align: right;
+}
+
+.lang-ur .process-step {
+    flex-direction: row-reverse;
+}
+
+.lang-ur .step-number {
+    margin-right: 0;
+    margin-left: 20px;
+}
+
+.lang-ur .faq-question {
+    text-align: right;
+}
+
+.lang-ur .faq-answer {
+    text-align: right;
+}
+
+.lang-ur .doc-list li {
+    text-align: right;
+    flex-direction: row-reverse;
+}
+
+.lang-ur .doc-list i {
+    margin-right: 0;
+    margin-left: 15px;
+}
+
+/* Ensure proper text alignment for mixed content */
+.lang-ur [dir="ltr"] {
+    direction: ltr;
+    text-align: left;
+    display: inline-block;
+}
+
+.lang-ur .hero-stats .stat-item {
+    text-align: center;
+}
+
+.lang-ur .service-card,
+.lang-ur .feature-card,
+.lang-ur .contact-info-card {
+    text-align: right;
+}
+
+.lang-ur .service-icon {
+    margin-right: auto;
+    margin-left: 0;
+}
+
+.lang-ur .read-more {
+    flex-direction: row-reverse;
+}
+
+.lang-ur .alert {
+    text-align: right;
+    border-left: none;
+    border-right: 4px solid;
+}
+
+.lang-ur .alert-success {
+    border-right-color: #22c55e;
+}
+
+.lang-ur .alert-danger {
+    border-right-color: #ef4444;
+}
+
+.lang-ur .alert-warning {
+    border-right-color: #f59e0b;
+}
+
+/* Phone number and email LTR in Urdu mode */
+.lang-ur .top-bar span,
+.lang-ur .footer-contact li {
+    direction: ltr;
+    text-align: right;
+}
+
+/* Form placeholder in Urdu */
+.lang-ur ::placeholder {
+    font-family: 'Noto Nastaliq Urdu', 'Inter', sans-serif;
+}
+
+/* Fix for Bootstrap dropdown in RTL */
+.lang-ur .dropdown-menu {
+    text-align: right;
+}
+
+/* Card text alignment */
+.lang-ur .card-title,
+.lang-ur .card-text {
+    text-align: right;
+}
+
+/* Team cards */
+.lang-ur .team-card {
+    text-align: center;
+}
+
+.lang-ur .team-info {
+    text-align: center;
+}
+
+/* Breadcrumb */
+.lang-ur .breadcrumb-item + .breadcrumb-item::before {
+    float: right;
+    padding-left: 0.5rem;
+    padding-right: 0;
+}
